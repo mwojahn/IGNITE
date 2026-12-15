@@ -17,11 +17,13 @@ import { questionnaireConfig as deQuestionnaire } from './questionnaireConfig'
 import { questionnaireConfig as enQuestionnaire } from './questionnaireConfig.en'
 import { guidePackages as deGuidePackages } from './guidePackages'
 import { guidePackages as enGuidePackages } from './guidePackages.en'
+import { teamIntros as deTeamIntros } from './teamIntros'
+import { teamIntros as enTeamIntros } from './teamIntros.en'
 
-const de = { ...deStatic, advisoryMembers: deAdvisoryMembers, openTeams: deOpenTeams, externalEvents: deExternalEvents, questionnaireConfig: deQuestionnaire, guidePackages: deGuidePackages }
+const de = { ...deStatic, advisoryMembers: deAdvisoryMembers, openTeams: deOpenTeams, externalEvents: deExternalEvents, questionnaireConfig: deQuestionnaire, guidePackages: deGuidePackages, teamIntros: deTeamIntros }
 export type Copy = typeof de
 
-const en: Copy = { ...enStatic, advisoryMembers: enAdvisoryMembers, openTeams: enOpenTeams, externalEvents: enExternalEvents, questionnaireConfig: enQuestionnaire, guidePackages: enGuidePackages }
+const en: Copy = { ...enStatic, advisoryMembers: enAdvisoryMembers, openTeams: enOpenTeams, externalEvents: enExternalEvents, questionnaireConfig: enQuestionnaire, guidePackages: enGuidePackages, teamIntros: enTeamIntros }
 
 const copy: Record<Locale, Copy> = { de, en }
 
